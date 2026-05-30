@@ -3,10 +3,6 @@
 **Objective**
 - **Summary**: Provide a small Tkinter GUI to generate secure passwords with configurable length, character sets, and enforcement rules.
 
-**What I Changed**
-- **Fix**: Updated the generated password field styling so generated text is clearly visible on the dark theme (`readonlybackground="#1e1e1e"`, `disabledforeground="#ffffff"`). This prevents the readonly text from appearing too light.
-- **Validation**: Confirmed the script compiles with Python (no syntax errors).
-
 **How To Run**
 - **From the project folder**: run the GUI with the system Python launcher.
 
